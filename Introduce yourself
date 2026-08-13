@@ -1,0 +1,20 @@
+using System;
+
+public class HelloWorld
+{
+    public static void Main(string[] args)
+    {
+        Console.Write("What is your name: ");
+        string name = Console.ReadLine();
+        Console.Write("How Old Are you: ");
+        int age = Convert.ToInt32(Console.ReadLine());
+        Console.Write("What is your weight: ");
+        double weight = Convert.ToDouble(Console.ReadLine());
+        Console.Write("What is your Pound: ");
+        double pound = Convert.ToDouble(Console.ReadLine());
+        string weight1 = weight.ToString("F2");
+        bool Tr = true;
+
+        Console.WriteLine("Hello! my name is  " + name + " I am " + age + " Years old " + " I weigh " + weight1 + "kg" + " my pound is " + pound +" "+ Tr);
+    }
+}
