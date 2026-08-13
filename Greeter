@@ -1,0 +1,15 @@
+using System;
+
+public class HelloWorld
+{
+    public static void Main(string[] args)
+    {
+        string name = "Justine Kurt";
+        int age = 19;
+        double kg = 59.0;
+        double pound = 123.22;
+        bool tr = true;
+
+        Console.Write("Hello! my name is " + name + " I am " + age + " I Weigh " + kg + ".00kg" + " and my pound is " + pound + " "+ tr);
+    }
+}
